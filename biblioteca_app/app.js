@@ -1,8 +1,8 @@
 // Dirección de la API FastAPI
 //const API_URL = "http://localhost:8000";
 
-const API_URL = "https://biblioteca-dianyy.onrender.com/prestamos";
-; // Cambia esto a la URL de tu API desplegada
+const API_URL = "https://biblioteca-dianyy.onrender.com";
+// Cambia esto a la URL de tu API desplegada
 
 // Referencias a los elementos del HTML
 const formulario = document.getElementById("loan-form");
